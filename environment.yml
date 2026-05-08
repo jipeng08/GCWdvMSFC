@@ -1,0 +1,38 @@
+name: GCWdvMSFC
+version:1.0
+enable:true
+
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+
+  # Python version
+  - python=3.9
+
+  # Deep Learning
+  - pytorch
+  - torchvision
+
+  # Scientific Computing
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+
+  # Visualization
+  - matplotlib
+
+  # Computer Vision
+  - opencv
+
+  # Utilities
+  - tqdm
+  - pyyaml
+  - tensorboard
+
+  - pip
+
+#The above are the minimum version requirements, or try the appropriate version when the operation is interrupted.
